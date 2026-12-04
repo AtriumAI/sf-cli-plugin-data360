@@ -81,7 +81,7 @@ npx mocha 'test/lib/**/*.test.ts' 'test/commands/crud/*.test.ts' 'test/commands/
 
 ## Prerequisites
 
-- Node.js >= 18
+- Node.js >= 20
 - Salesforce CLI (`sf`) installed
 - A Salesforce org with Data Cloud provisioned
 - Org authenticated: `sf org login web -a <alias>`
