@@ -6,7 +6,7 @@
 
 | Requirement    | Version                   | Check              |
 | -------------- | ------------------------- | ------------------ |
-| Node.js        | >= 18                     | `node --version`   |
+| Node.js        | >= 20                     | `node --version`   |
 | Salesforce CLI | Latest                    | `sf --version`     |
 | yarn           | v1.x                      | `yarn --version`   |
 | Data Cloud     | Provisioned on target org | Setup → Data Cloud |
