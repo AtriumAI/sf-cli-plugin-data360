@@ -16,7 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- **Node 20 is the minimum** — `engines.node` moves from `>=18` to `>=20`. **Breaking:** Node 18 is no longer supported. A yarn install from this repo now forces the `minimatch` that `@oclif/core` loads to 11.0.8 (via `resolutions`) to clear a container-scan finding (10.x has no fixed release), and minimatch 11 runs on Node 20 or 22+ only. `websocket-driver` (0.8.1) and `ws` (8.23.0) are re-resolved in `yarn.lock` for the same scan. `sf plugins install` runs npm, which ignores `resolutions` and `yarn.lock`, so that path still gets the minimatch 10.x that `@oclif/core` asks for, until an `@oclif/core` release moves to minimatch 11.
+- **Node 20 is the minimum** — `engines.node` moves from `>=18` to `>=20`. **Breaking:** Node 18 is no longer supported. A yarn install from this repo now forces the `minimatch` that `@oclif/core` loads to 11.0.10 (via `resolutions`) to clear a container-scan finding and three minimatch advisories (10.x has no fixed release), and minimatch 11 runs on Node 20 or 22+ only. `websocket-driver` (0.8.3), `ws` (8.23.0) and `cross-spawn` (7.1.2) are re-resolved in `yarn.lock` for the same reasons. Dev-only minimatch 9.x copies under typescript-eslint and `@oclif/plugin-command-snapshot` move to 11.0.10 too, and linkinator's `glob` moves to 14.0.7, the first line that runs on minimatch 11; typedoc's copy stays on 9.x because no typedoc release runs on minimatch 11. `sf plugins install` runs npm, which ignores `resolutions` and `yarn.lock`, so that path still gets the minimatch 10.x that `@oclif/core` asks for, until an `@oclif/core` release moves to minimatch 11.
 
 ### Fixed
 
